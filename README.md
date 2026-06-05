@@ -1,7 +1,12 @@
-## Hi there 👋
 
 # 💫 About Me:
-I'm Omar AbdelMoneim, <br>a Full-Stack Web Developer specializing <br>in Angular and .NET. Passionate about technology, <br>problem-solving, and continuous learning. 🚀
+👋 Hey there, I'm Omar AbdelMoneim
+
+💻 Full-Stack Web Developer | Angular & .NET
+🚀 Turning ideas into scalable web applications
+🧩 Passionate about clean code and problem-solving
+📚 Constantly learning and growing in the world of technology
+🌟 Building today, improving tomorrow
 
 
 ## 🌐 Socials:
